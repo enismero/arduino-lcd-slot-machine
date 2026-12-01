@@ -2,6 +2,11 @@
 
 ![Circuit Diagram](SlotMachine.png)
 
+| Pair Win (2x) | Default Screen | Diamond Jackpot (25x) |
+| :---: | :---: | :---: |
+| ![Pair](pair.png) | ![Default](default.png) | ![Diamond](diamond.png) |
+
+
 An interactive, arcade-style Slot Machine built with **Arduino**, featuring custom 5x8 pixel graphics on a **16x2 I2C LCD**, dynamic potentiometer-controlled betting, weighted symbol probabilities, free spins, and rhythm-synchronized LED & buzzer celebrations.
 
 ## ✨ Features
